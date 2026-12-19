@@ -30,9 +30,6 @@ const coverFor = (cover: string | undefined) => {
 
 <Base title={siteTitle}>
   <section class="mt-hero" aria-labelledby="mt-hero-title">
-    <div class="mt-shape mt-shape-a" aria-hidden="true"></div>
-    <div class="mt-shape mt-shape-b" aria-hidden="true"></div>
-    <div class="mt-shape mt-shape-c" aria-hidden="true"></div>
     <p class="mt-kicker"><span>TERMINAL</span> / <span>{isEn ? 'LOGS, PROJECTS & NOTES' : '日志、项目与小笺'}</span> / <span>2026</span></p>
     <h1 id="mt-hero-title" class="mt-hero-title">
       <span class="mt-hero-name">{profileData.name || siteTitle}</span>
@@ -49,15 +46,6 @@ const coverFor = (cover: string | undefined) => {
       </nav>
     </div>
   </section>
-
-  <div class="mt-marquee" aria-hidden="true">
-    <div class="mt-marquee-track">
-      <span>{isEn ? 'stdout: design · code · teaching' : 'stdout: design · code · teaching'}</span><span>✳</span>
-      <span>{isEn ? 'exit 0' : 'exit 0'}</span><span>✳</span>
-      <span>{isEn ? 'stdin: hello world' : 'stdin: hello world'}</span><span>✳</span>
-      <span>{isEn ? 'stdout: design · code · teaching' : 'stdout: design · code · teaching'}</span><span>✳</span>
-    </div>
-  </div>
 
   <section class="mt-section" aria-labelledby="mt-works-title">
     <header class="mt-section-head">
