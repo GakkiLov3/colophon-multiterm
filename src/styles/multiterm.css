@@ -391,7 +391,7 @@ body.mt-body {
 }
 .mt-top { border-bottom: 1px solid var(--mt-line); background: color-mix(in srgb, var(--mt-paper) 95%, transparent); padding-top: 0.8rem; padding-bottom: 0.8rem; }
 .mt-brand { gap: 0.55rem; }
-.mt-mark { width: auto; min-width: 2rem; height: 2.2rem; padding: 0 0.5rem; border-radius: 6px; border: 1px solid var(--mt-accent); background: transparent; color: var(--mt-accent); box-shadow: none; font-family: var(--mt-mono); font-weight: 700; font-size: 0.9rem; }
+.mt-mark { width: 2.2rem; min-width: 0; height: 2.2rem; padding: 0; flex: 0 0 auto; border-radius: 6px; border: 1px solid var(--mt-accent); background: transparent; color: var(--mt-accent); box-shadow: none; font-family: var(--mt-mono); font-weight: 700; font-size: 0.9rem; }
 .mt-brand-text strong { font-family: var(--mt-mono); font-weight: 700; letter-spacing: -0.02em; font-size: 0.95rem; }
 .mt-brand-text small { font-family: var(--mt-mono); font-size: 0.68rem; color: var(--mt-muted); letter-spacing: 0; }
 .mt-nav { gap: 0.1rem 0.1rem; }
